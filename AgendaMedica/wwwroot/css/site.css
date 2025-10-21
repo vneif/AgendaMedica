@@ -1,0 +1,139 @@
+html {
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
+    scroll-behavior: smooth;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+body {
+    margin: 0;
+    margin-bottom: 60px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    line-height: 1.6;
+    color: #333;
+}
+
+h1 {
+    font-size: 2rem;
+    color: #258cfb;
+    margin-bottom: 0.5rem;
+}
+
+h3, h4 {
+    font-weight: 500;
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+label.control-label {
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+input.form-control,
+select.form-control,
+textarea.form-control {
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 0.375rem;
+    padding: 0.5rem 0.75rem;
+    font-size: 1rem;
+}
+
+.btn {
+    display: inline-block;
+    font-weight: 500;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    text-align: center;
+    cursor: pointer;
+    color: #fff;
+    background-color: #258cfb;
+}
+
+.btn-primary {
+    background-color: #258cfb;
+}
+
+.btn-danger {
+    background-color: #d9534f;
+}
+
+
+a {
+    color: #258cfb;
+    text-decoration: none;
+    font-weight: 500;
+    margin-right: 0.5rem;
+}
+
+    a[href*="Delete"] {
+        color: #d9534f;
+    }
+
+
+.text-danger {
+    font-size: 0.875rem;
+    color: #d9534f;
+}
+
+.alert {
+    padding: 0.75rem 1rem;
+    border-radius: 0.375rem;
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.alert-error {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 0.375rem;
+    overflow: hidden;
+}
+
+thead {
+    background-color: #258cfb;
+    color: #fff;
+}
+
+th, td {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 0.375rem;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+
+div {
+    margin-top: 1rem;
+}
